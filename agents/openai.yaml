@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆卡包站点工作室"
+  short_description: "把灵感和主体参考图变成一套高质量卡牌素材与可交互拆包站点，完成视觉和流程验收"
+  default_prompt: "使用 $card-pack-studio，根据我的灵感和主体参考图设计素材、生成拆包站点并完成验收。"
