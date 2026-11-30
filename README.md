@@ -4,6 +4,10 @@
 
 这是一个 Codex Skill，包含设计方法、可复用生图提示词、静态网站模板、素材导出与站点组装脚本。图片由使用者环境中的生图工具生成。
 
+## 效果展示
+
+https://github.com/user-attachments/assets/a11222c2-4a87-4003-a375-a63d978c2cbd
+
 ## 安装
 
 将仓库克隆到 Codex 的 skills 目录：
